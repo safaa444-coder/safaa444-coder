@@ -1,16 +1,34 @@
-## Hi there 👋
+# Hi, I'm Safaa Barakat 👋
 
-<!--
-**safaa444-coder/safaa444-coder** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
+- QA Engineer and Software Tester
+- B.S. Computer Science, University of California, Davis
+- B.S. Mathematics, University of California, Davis
+- Experienced in software testing and quality assurance
+- Currently building automation skills with Python, Selenium, Pytest, and Postman
 
-Here are some ideas to get you started:
+## Technical Skills
+- Manual Testing
+- Test Case Design
+- API Testing
+- Regression Testing
+- Selenium WebDriver
+- Python
+- Pytest
+- Postman
+- Git & GitHub
+- SQL
+- Jira
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+### Urban Routes Automation Testing
+Automated web testing using Selenium WebDriver and Pytest.
+
+### Urban Grocers API Testing
+API testing using Postman and automated validation techniques.
+
+### Python QA Automation
+Automation scripts and testing exercises developed during QA training.
+
+## Connect With Me
+LinkedIn: www.linkedin.com/in/safaa-barakat-fl
